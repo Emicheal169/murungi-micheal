@@ -1,0 +1,6 @@
+{
+  "name": "SmartSchoolsHub - School Management System",
+  "description": "Comprehensive cloud school ERP and multi-portal management system for administrators, educators, students, and parents with academics, fees, attendance, AI report assistant, and communications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
